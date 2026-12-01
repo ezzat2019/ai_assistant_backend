@@ -1,0 +1,109 @@
+# Arabic translations for AI Assistant Backend.
+msgid ""
+msgstr ""
+"Project-Id-Version: ai_assistant_backend 1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+msgid "Invalid email or password"
+msgstr "البريد الإلكتروني أو كلمة المرور غير صحيحة"
+
+msgid "Email already exists"
+msgstr "البريد الإلكتروني موجود بالفعل"
+
+msgid "User not found"
+msgstr "المستخدم غير موجود"
+
+msgid "Invalid or expired refresh token"
+msgstr "رمز التحديث غير صالح أو منتهي الصلاحية"
+
+msgid "Logged out successfully"
+msgstr "تم تسجيل الخروج بنجاح"
+
+msgid "Logged out from all devices"
+msgstr "تم تسجيل الخروج من جميع الأجهزة"
+
+msgid "Device logged out successfully"
+msgstr "تم تسجيل الخروج من الجهاز بنجاح"
+
+msgid "Session not found"
+msgstr "الجلسة غير موجودة"
+
+msgid "Forbidden"
+msgstr "غير مسموح"
+
+msgid "Old password is incorrect"
+msgstr "كلمة المرور القديمة غير صحيحة"
+
+msgid "Passwords do not match"
+msgstr "كلمتا المرور غير متطابقتين"
+
+msgid "Password changed successfully"
+msgstr "تم تغيير كلمة المرور بنجاح"
+
+msgid "If the email exists, a reset code has been sent"
+msgstr "إذا كان البريد موجودًا، فقد تم إرسال رمز إعادة التعيين"
+
+msgid "Invalid or expired reset code"
+msgstr "رمز إعادة التعيين غير صالح أو منتهي الصلاحية"
+
+msgid "Password reset successfully"
+msgstr "تمت إعادة تعيين كلمة المرور بنجاح"
+
+msgid "please fill email"
+msgstr "البريد الإلكتروني مطلوب"
+
+msgid "Field required"
+msgstr "هذا الحقل مطلوب"
+
+msgid "Invalid email address"
+msgstr "البريد الإلكتروني غير صالح"
+
+msgid "Value is too short"
+msgstr "القيمة قصيرة جدًا"
+
+msgid "Value is too long"
+msgstr "القيمة طويلة جدًا"
+
+msgid "Value must be a string"
+msgstr "القيمة يجب أن تكون نصًا"
+
+msgid "Validation error"
+msgstr "خطأ في التحقق من البيانات"
+
+msgid "Invalid or expired token"
+msgstr "رمز الدخول غير صالح أو منتهي الصلاحية"
+
+msgid "Token has expired"
+msgstr "انتهت صلاحية رمز الدخول"
+
+msgid "Invalid token"
+msgstr "رمز الدخول غير صالح"
+
+msgid "%(n)s seconds ago"
+msgstr "منذ %(n)s ثانية"
+
+msgid "%(n)s minutes ago"
+msgstr "منذ %(n)s دقيقة"
+
+msgid "%(n)s hours ago"
+msgstr "منذ %(n)s ساعة"
+
+msgid "%(n)s days ago"
+msgstr "منذ %(n)s يوم"
+
+msgid "Received your message: %(message)s"
+msgstr "تم استلام رسالتك: %(message)s"
+
+msgid "Generated message for: %(message)s"
+msgstr "رسالة مولّدة لـ: %(message)s"
+
+msgid "Conversation history for ID: %(conversation_id)s"
+msgstr "سجل المحادثة رقم: %(conversation_id)s"
+
+msgid "Conversation %(n)s"
+msgstr "محادثة %(n)s"

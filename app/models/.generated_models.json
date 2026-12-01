@@ -1,0 +1,14 @@
+[
+    "base.py",
+    "products.py",
+    "projects.py",
+    "users.py",
+    "conversations.py",
+    "password_reset_tokens.py",
+    "user_profiles.py",
+    "user_sessions.py",
+    "users_projects.py",
+    "messages.py",
+    "refresh_tokens.py",
+    "__init__.py"
+]
